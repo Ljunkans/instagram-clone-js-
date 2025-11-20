@@ -1,0 +1,98 @@
+/* Base */
+
+html, body {
+    margin: 20px 0;
+    padding: 0;
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 13px;
+    background-color: #C6C6C6;
+}
+
+/* Layout Wrapper */
+
+.container {
+    width: 375px;
+    margin: 0 auto;
+    border: 3px solid black;
+    border-radius: 10px;
+    background-color: #fff;
+    padding: 10px 0;
+}
+
+
+/* Header */
+
+header {
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #C6C6C6;
+    padding: 16px 15px;
+    }
+
+.logo-img {
+    width: 127px;
+}
+
+.avatar-img {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+}
+
+/* Typography */
+
+p {
+    margin: 0;
+    padding-left: 7px;
+}
+
+/* Post Meta */
+
+.user-info {
+    display: flex;
+    align-items: start;
+    padding: 10px 17px 10px 10px;
+}
+
+.location-text {
+    font-size: 12px;
+}
+
+/* Post Content */
+
+.post-content {
+    border-bottom: 1px solid #C6C6C6;
+    padding: 10px 0;
+}
+
+.post-content:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.post-img {
+    width: 375px;
+}
+
+.icons img {
+    width: 23px;
+    padding-top: 5px;
+    padding-left: 10px;
+    transition: filter 0.5s ease;
+}
+
+.icons img:hover {
+   filter: invert(1) brightness(0.4);
+}
+
+.like-count, 
+.username-caption {
+    padding: 0 18px 12px 13px;
+}
+
+/* Utilities */
+.bold {
+    font-weight: bold;
+}
